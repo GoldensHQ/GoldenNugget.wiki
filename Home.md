@@ -1,17 +1,17 @@
 # GoldenNugget Wiki
 
-GoldenNugget настраивает iPhone и iPad с iOS 26.2–27.x: твики, обои PosterBoard, шаблоны и системные службы.
+GoldenNugget customizes iPhones and iPads running iOS 26.2–27.x, including tweaks, PosterBoard wallpapers, templates, and system daemons.
 
-> Перед применением изменений сделайте резервную копию устройства. Операция восстановления может занять время и повлиять на данные.
+> Make a separate device backup before applying changes. Restores can take time and may affect your data.
 
-## Руководства
+## Guides
 
-- [Установка и первый запуск](Установка-и-первый-запуск)
-- [Как применять твики](Как-применять-твики)
-- [Пресеты и перенос настроек](Пресеты-и-перенос-настроек)
-- [Обои и шаблоны](Обои-и-шаблоны)
-- [Настройки и темы](Настройки-и-темы)
-- [CLI](CLI)
-- [Проблемы и отчёты об ошибках](Проблемы-и-отчёты-об-ошибках)
+- [Installation and first launch](Installation-and-first-launch)
+- [Applying tweaks](Applying-tweaks)
+- [Presets and portability](Presets-and-portability)
+- [Wallpapers and templates](Wallpapers-and-templates)
+- [Settings and themes](Settings-and-themes)
+- [Command line](Command-line)
+- [Troubleshooting and bug reports](Troubleshooting-and-bug-reports)
 
-[Исходный код](https://github.com/GoldenNugget-Team/GoldenNugget) · [Дисклеймер](https://github.com/GoldenNugget-Team/GoldenNugget/blob/main/docs/DISCLAIMER.md)
+[Source code](https://github.com/GoldenNugget-Team/GoldenNugget) · [Disclaimer](https://github.com/GoldenNugget-Team/GoldenNugget/blob/main/docs/DISCLAIMER.md)
