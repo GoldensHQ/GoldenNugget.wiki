@@ -17,6 +17,6 @@ The CLI can make a static plan offline:
 
 ```sh
 python nugget_cli.py apply --dry-run --ios-version 27.0 --model iPhone16,1 --preset none --enable SBBuildNumber --json
-```sh
+```
 
 The dry run checks known compatibility and conflicts. It does not predict whether a real backup or restore will succeed.
