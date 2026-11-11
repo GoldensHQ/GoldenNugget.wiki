@@ -1,5 +1,3 @@
-# Applying tweaks
-
 1. Connect and unlock a supported device. Confirm that its iOS version and model appear on Home.
 2. Choose the tweak sections in the sidebar: SpringBoard, Internal, Status Bar, Liquid Glass, Daemons, or Templates. Some options depend on device and iOS version.
 3. Review the pre-apply summary. Resolve conflicts, compatibility warnings, and safety-rule blocks before continuing.
