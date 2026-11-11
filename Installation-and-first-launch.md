@@ -1,5 +1,3 @@
-# Installation and first launch
-
 ## Compatibility
 
 GoldenNugget supports iOS 26.2–27.x. On Windows, install Apple Devices or iTunes. On Linux, USB access needs `usbmuxd` and `libimobiledevice`.
