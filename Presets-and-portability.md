@@ -1,5 +1,3 @@
-# Presets and portability
-
 Presets save tweak choices for later use. Use **Settings → Presets** to save, load, import, export, or delete them. The **Manage** button on Home opens a quick preset list; double-click a row to apply a preset.
 
 ## Export formats
