@@ -1,5 +1,3 @@
-# Command line
-
 Run commands from the repository directory with `python nugget_cli.py`. Packaged builds expose the same CLI through `Nugget`. Use `--help` for the full list and per-command options.
 
 ## Common commands
