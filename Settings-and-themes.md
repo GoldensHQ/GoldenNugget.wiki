@@ -1,5 +1,3 @@
-# Settings and themes
-
 **Settings → Appearance → Accent Color** lets you choose an accent color. Changes apply immediately. The light/dark selector has been removed from Settings. A previously saved color mode still applies at startup; the app does not follow the operating system theme.
 
 Under **Settings → Backup**, you can choose the backup/cache location and manage the experimental fast backup cache. Backup files may be large, so choose a volume with enough free space. The cache is on by default; turning it off uses a fresh live protective backup on each apply.
