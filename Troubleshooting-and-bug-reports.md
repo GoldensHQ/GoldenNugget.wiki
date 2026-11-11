@@ -10,6 +10,6 @@ Keep the device connected and read the error shown in the app log. Do not delete
 
 ## Report a bug
 
-Open **Settings → About → Report a Bug** to reach [GitHub Issues](https://github.com/GoldenNugget-Team/GoldenNugget/issues/new). Include the app version, operating system, iOS version, exact steps, expected result, actual result, and relevant error text.
+If GoldenNugget shows an error window, report the bug from there: it opens a GitHub issue with the error details already filled in. Otherwise, open a new [GitHub issue](https://github.com/GoldenNugget-Team/GoldenNugget/issues/new/choose) yourself. Include the app version, operating system, iOS version, exact steps, expected result, actual result, and relevant error text.
 
-Use **Settings → About → Export Diagnostics** or **Export Diagnostics** in the log viewer. Review and edit the preview before saving or sharing the ZIP. It contains selected app details and a redacted log tail; it is saved locally and is not uploaded automatically. Avoid attaching backup files, pairing records, or secrets to a public issue.
+To attach diagnostics, open **Settings → Support → App Log** and choose **Export Diagnostics**. The same log window opens from **Open application log** on the apply result card. Review and edit the preview before saving or sharing the ZIP. It contains selected app details and a redacted log tail; it is saved locally and is not uploaded automatically. Avoid attaching backup files, pairing records, or secrets to a public issue.
