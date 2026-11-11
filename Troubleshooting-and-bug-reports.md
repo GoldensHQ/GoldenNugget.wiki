@@ -1,5 +1,3 @@
-# Troubleshooting and bug reports
-
 ## Device not detected
 
 Unlock the device, reconnect it over USB, and accept its trust prompt. On Windows, install Apple Devices or iTunes. On Linux, ensure `usbmuxd` and `libimobiledevice` are installed and the `usbmuxd` service/socket is available. Then restart GoldenNugget and refresh the device list.
